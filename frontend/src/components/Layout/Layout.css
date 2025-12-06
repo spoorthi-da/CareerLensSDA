@@ -1,0 +1,9 @@
+/* Custom styles for Layout component */
+/* Background image customization - change the path in Layout.js or replace the image in public/images/ */
+
+/* To customize the background, you can:
+   1. Replace public/images/background.jpg with your own image
+   2. Or update the backgroundImage URL in Layout.js to point to your image
+   3. Adjust the backgroundColor opacity in the '&::before' pseudo-element
+*/
+

@@ -1,0 +1,10 @@
+# Place your background images here
+# Update the backgroundImage URL in src/components/Layout/Layout.js to use your image
+# Supported formats: JPG, PNG, WebP
+# Recommended size: 1920x1080 or larger
+# 
+# To change background:
+# 1. Add your image to this directory (e.g., background.jpg)
+# 2. Update Layout.js: backgroundImage: 'url(/images/your-image.jpg)'
+# 3. Adjust the overlay opacity in Layout.js if needed
+
